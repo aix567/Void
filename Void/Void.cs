@@ -6,9 +6,7 @@ using System.Text;
 
 namespace Void
 {
-    // Void: Medium -> High -> SYSTEM on Windows 10/11.
-    // Stage 1: HKCU ms-settings hijack + fodhelper auto-elevate (Medium -> High).
-    // Stage 2: SeDebugPrivilege + winlogon token duplicate + CreateProcessWithTokenW (High -> SYSTEM).
+
     internal static class Program
     {
         const string Key = @"Software\Classes\ms-settings\Shell\Open\command";
